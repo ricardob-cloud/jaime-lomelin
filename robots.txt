@@ -36,4 +36,4 @@ Allow: /
 User-agent: *
 Allow: /
 
-Sitemap: https://dominio-por-definir/sitemap.xml
+Sitemap: https://jaimelomelin.com/sitemap.xml
